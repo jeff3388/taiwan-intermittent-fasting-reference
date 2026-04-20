@@ -1,0 +1,81 @@
+{
+  "protocol": "16:8",
+  "description": "每天斷食 16 小時，進食窗口 8 小時。以下三個版本根據台灣上班族常見作息設計",
+  "source_basis": "Wilkinson MJ et al. (2020). Ten-Hour Time-Restricted Eating Reduces Weight, Blood Pressure, and Atherogenic Lipids in Patients with Metabolic Syndrome. Cell Metabolism.",
+  "schedules": [
+    {
+      "version": "A",
+      "label": "早班版（最常見）",
+      "suitable_for": "9 點上班、習慣不吃早餐、或願意延遲早餐到中午的上班族",
+      "eating_window": { "start": "12:00", "end": "20:00" },
+      "fasting_window": { "start": "20:00", "end": "12:00" },
+      "daily_schedule": [
+        { "time": "07:00", "action": "起床，喝一杯白開水（500ml）" },
+        { "time": "07:30", "action": "通勤途中：黑咖啡或無糖綠茶（不中斷斷食）" },
+        { "time": "09:00", "action": "上班，若有飢餓感：再喝 500ml 水" },
+        { "time": "12:00", "action": "進食窗口開始 — 午餐（建議以蛋白質開齋）" },
+        { "time": "15:00", "action": "下午點心（若有飢餓感），超商茶葉蛋 + 無糖豆漿" },
+        { "time": "18:30", "action": "晚餐（進食窗口最後一餐，完整 211 餐盤）" },
+        { "time": "20:00", "action": "斷食窗口開始，之後只飲水 / 無糖茶 / 黑咖啡" }
+      ],
+      "taiwan_context": "台灣上班族最容易執行的版本：早餐略過（或以黑咖啡替代），從午餐開始進食。下午茶時間（3點）以超商低糖零食應對",
+      "challenge": "同事聚餐或外出早餐場合需要說明或婉拒",
+      "tip": "若早上真的非常飢餓，可以喝無糖豆漿 250ml（45 kcal）作為過渡，不影響多數人的斷食效果"
+    },
+    {
+      "version": "B",
+      "label": "彈性版",
+      "suitable_for": "想嘗試 16:8 但無法完全略過早餐的人，或有固定早餐習慣者",
+      "eating_window": { "start": "11:00", "end": "19:00" },
+      "fasting_window": { "start": "19:00", "end": "11:00" },
+      "daily_schedule": [
+        { "time": "07:00", "action": "起床，喝水，可喝黑咖啡 / 無糖茶" },
+        { "time": "09:00", "action": "上班" },
+        { "time": "11:00", "action": "進食窗口開始 — 建議以高蛋白食物開齋（茶葉蛋、豆腐）" },
+        { "time": "13:00", "action": "午餐" },
+        { "time": "16:00", "action": "下午點心（若需要）" },
+        { "time": "19:00", "action": "晚餐結束，斷食開始" }
+      ],
+      "taiwan_context": "晚上 7 點後停止進食，符合很多人「睡前不吃東西」的習慣。上午 11 點前維持無熱量飲品即可",
+      "challenge": "晚上 7 點後若有聚餐或家庭晚餐需要調整",
+      "tip": "若晚餐常在 7:30–8:00，可將斷食開始點推遲到 8:00，使用 15:9 協議（同樣有效）"
+    },
+    {
+      "version": "C",
+      "label": "夜班 / 晚型版",
+      "suitable_for": "輪班工作、習慣晚睡晚起、或有固定晚上聚餐需求者",
+      "eating_window": { "start": "14:00", "end": "22:00" },
+      "fasting_window": { "start": "22:00", "end": "14:00" },
+      "daily_schedule": [
+        { "time": "10:00", "action": "起床，喝水 / 黑咖啡 / 無糖茶" },
+        { "time": "14:00", "action": "進食窗口開始 — 第一餐（相當於早午餐）" },
+        { "time": "18:00", "action": "第二餐（正餐）" },
+        { "time": "20:30", "action": "輕食或點心（若需要）" },
+        { "time": "22:00", "action": "斷食開始" }
+      ],
+      "taiwan_context": "適合台灣夜貓族或輪班工作者。進食窗口包含晚餐時間，不影響社交聚餐",
+      "challenge": "若工作至深夜且需要精神，空腹狀態可能影響專注力",
+      "tip": "夜班前可在進食窗口補充完整營養，工作期間補充黑咖啡維持代謝"
+    }
+  ],
+  "general_guidelines": {
+    "opening_meal_recommendation": {
+      "zh": "以蛋白質開齋（而非高碳水食物）有助緩和血糖上升、維持較長飽腹感",
+      "examples": ["茶葉蛋 2 顆", "舒肥雞胸", "無糖希臘優格", "豆腐", "水煮蛋"]
+    },
+    "common_mistakes": [
+      "以手搖飲或含糖咖啡「開齋」，導致血糖急升後快速下降，更飢餓",
+      "進食窗口內暴飲暴食，抵消熱量赤字效果",
+      "斷食窗口飲用隱藏熱量飲品（拿鐵、奶茶）",
+      "斷食不足 14 小時就結束，效果顯著降低"
+    ],
+    "who_should_not_fast": [
+      "懷孕或哺乳婦女",
+      "18 歲以下",
+      "有進食障礙（厭食症、暴食症）病史",
+      "第一型糖尿病患者",
+      "服用需配餐的藥物（如 Metformin、某些降血壓藥）",
+      "有低血糖症狀者"
+    ]
+  }
+}
